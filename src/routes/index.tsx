@@ -227,8 +227,6 @@ function HomePage() {
         </div>
       </section>
 
-      <FarmhouseHighlight variant="home" />
-
       {/* EARLY CTA — moved up for engagement */}
       <Section className="!py-16 lg:!py-20">
         <div className="reveal relative overflow-hidden rounded-[2rem] gradient-forest p-10 sm:p-14 text-primary-foreground">
@@ -353,6 +351,8 @@ function HomePage() {
           </div>
         </div>
       </Section>
+
+      <FarmhouseHighlight variant="home" />
 
       {/* PARALLAX QUOTE */}
       <section className="relative h-[60vh] overflow-hidden section-band section-dark">

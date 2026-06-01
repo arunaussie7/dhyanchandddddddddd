@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Compass, Eye, Target, Award } from "lucide-react";
+import dhyanchandImg from "@/assets/founder-dhyanchand.png";
 import darshanImg from "@/assets/founder-darshan.png";
 import deekshitImg from "@/assets/founder-deekshit.png";
 import fieldsImg from "@/assets/parallax-fields.jpg";
@@ -10,7 +11,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: `About — ${SITE.name}` },
-      { name: "description", content: "Founded by Darshan and Deekshit — young, experienced farmers building professional plantation management and global export from the Western Ghats." },
+      { name: "description", content: "Founded by Dhyanchand Gowda, Darshan and Deekshit — young farmers building professional plantation management and global export from the Western Ghats." },
       { property: "og:title", content: `About ${SITE.name}` },
       { property: "og:description", content: "Young farmers. Deep experience. Premium plantation management and global export." },
     ],
@@ -19,6 +20,12 @@ export const Route = createFileRoute("/about")({
 });
 
 const founders = [
+  {
+    name: "Dhyanchand Gowda",
+    role: "Founder",
+    img: dhyanchandImg,
+    bio: "A young, passionate farmer with a genuine love for the land. Dhyanchand learned plantation discipline hands-on from his father and spends time on active estates across Karnataka — observing crops, soil and seasonal rhythms. He maintains a trusted network of experienced farmers and field mentors, connects clients with the right on-ground expertise, and brings fresh energy to estate visits, planning conversations and long-term farm decisions. Calm, approachable and deeply invested in farming as a way of life, he helps bridge family wisdom with modern estate management.",
+  },
   {
     name: "Darshan",
     role: "Co-Founder",
@@ -38,6 +45,7 @@ const timeline = [
   { y: "2019", t: "Multi-estate operations", d: "Management expands to pepper, cardamom and larger mixed plantation portfolios." },
   { y: "2022", t: "Export relationships", d: "Direct buyer connections established across the Middle East and Southeast Asia." },
   { y: "2024", t: "Building the team", d: "Darshan and Deekshit formalise a shared operating model for professional estate management." },
+  { y: "2025", t: "Next generation leadership", d: "Dhyanchand Gowda steps in with field learning from his father and a growing network of experienced plantation mentors." },
   { y: "2026", t: SITE.name, d: "A unified brand serving landowners and producers with management, farmhouse builds and export support." },
 ];
 
@@ -53,13 +61,13 @@ function AboutPage() {
             </h1>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
               {SITE.name} is a professional plantation management and agricultural
-              export company built by Darshan and Deekshit — young, experienced farmers who
-              combine on-ground expertise with a modern, globally-minded operating philosophy.
+              export company led by Dhyanchand Gowda alongside Darshan and Deekshit — young farmers who
+              combine family field wisdom, experienced mentor networks and a modern, globally-minded operating philosophy.
             </p>
           </div>
           <div className="reveal relative">
             <div className="overflow-hidden rounded-3xl">
-              <img src={darshanImg} alt="Darshan in a tea plantation" loading="lazy" width={1280} height={1600} className="w-full aspect-[4/5] object-cover object-top" />
+              <img src={dhyanchandImg} alt="Dhyanchand Gowda on an agricultural estate" loading="lazy" width={768} height={1024} className="w-full aspect-[4/5] object-cover object-top" />
             </div>
             <div className="absolute -bottom-6 -left-6 glass rounded-2xl p-5 max-w-[240px] hidden sm:block">
               <p className="font-display text-3xl">Field-first</p>
@@ -71,9 +79,15 @@ function AboutPage() {
 
       <Section className="!pt-0">
         <SectionHeading eyebrow="Founders" title="The people behind the work." />
-        <div className="mt-14 grid gap-8 lg:grid-cols-2">
+        <div className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {founders.map((p, i) => (
-            <div key={p.name} className="reveal hover-lift overflow-hidden rounded-3xl bg-card border border-border" style={{ transitionDelay: `${i * 100}ms` }}>
+            <div
+              key={p.name}
+              className={`reveal hover-lift overflow-hidden rounded-3xl bg-card border ${
+                i === 0 ? "border-gold/40 ring-1 ring-gold/20" : "border-border"
+              }`}
+              style={{ transitionDelay: `${i * 100}ms` }}
+            >
               <div className="aspect-[4/3] overflow-hidden">
                 <img src={p.img} alt={p.name} loading="lazy" className="h-full w-full object-cover object-top" />
               </div>

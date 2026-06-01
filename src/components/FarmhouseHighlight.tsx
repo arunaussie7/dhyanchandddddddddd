@@ -62,7 +62,7 @@ export function FarmhouseHighlight({ variant = "home" }: Props) {
               <div className="absolute inset-0 bg-gradient-to-t from-[oklch(0.18_0.02_150/0.75)] via-transparent to-[oklch(0.18_0.02_150/0.2)] lg:bg-gradient-to-r lg:from-transparent lg:via-transparent lg:to-[oklch(0.18_0.02_150/0.55)]" />
               <div className="absolute left-6 top-6 inline-flex items-center gap-2 rounded-full bg-gold px-4 py-1.5 text-[10px] font-medium tracking-[0.22em] uppercase text-[oklch(0.18_0.02_150)]">
                 <Home className="h-3.5 w-3.5" />
-                Featured service
+                Specialist add-on
               </div>
             </div>
 
@@ -77,6 +77,9 @@ export function FarmhouseHighlight({ variant = "home" }: Props) {
                 Already have a house on your land? We help you redesign and build it into a proper
                 farmhouse — warm living spaces, outdoor decks, pool and lawn areas, and finishes
                 that match your plantation so you can stay comfortably while your estate is managed.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed opacity-75 italic">
+                A valued part of our estate services — alongside plantation management, not a standalone business line.
               </p>
 
               <ul className="mt-8 space-y-4">

@@ -123,8 +123,6 @@ function ServicesPage() {
         ]}
       />
 
-      <FarmhouseHighlight variant="services" />
-
       <Section className="section-band !py-24">
         <div className="reveal max-w-3xl">
           <Eyebrow>Flagship services</Eyebrow>
@@ -233,6 +231,8 @@ function ServicesPage() {
           ))}
         </div>
       </Section>
+
+      <FarmhouseHighlight variant="services" />
 
       <Section>
         <div className="reveal rounded-[2rem] gradient-forest p-10 sm:p-16 text-primary-foreground">
